@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Montasir Chowdhury Masrol - Personal Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        img.profile {
+            width: 180px;
+        }
+        .social-icons img {
+            width: 50px;
+            margin: 5px;
+            cursor: pointer;
+            transition: transform 0.3s;
+        }
+        .social-icons img:hover {
+            transform: scale(1.2);
+        }
+        .hobby-container {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 30px;
+            margin-top: 10px;
+        }
+        .hobby {
+            text-align: center;
+        }
+        .hobby img {
+            width: 120px;
+            margin-top: 5px;
+            border-radius: 10px;
+        }
+        .sports a {
+            text-decoration: none;
+            color: #e3b04b;
+            font-weight: bold;
+        }
+        .sports a:hover {
+            color: #d68c45;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Montasir Chowdhury Masrol</h1>
+        <p><i>Welcome to my personal portfolio!</i></p>
+        <nav>
+            <a href="#about">About</a> |
+            <a href="#education">Education</a> |
+            <a href="#skills">Skills</a> |
+            <a href="#favorites">Favorites</a> |
+            <a href="#links">Links</a> |
+            <a href="#contact">Contact</a>
+        </nav>
+        <button id="mode-toggle">🌙 Dark Mode</button>
+    </header>
+
+    <section id="about">
+        <h2>About Me</h2>
+        <img src="Montasir.JPG" alt="Montasir's Photo" class="profile">
+        <p>Hello! I’m <strong>Montasir Chowdhury Masrol</strong>, a <em>Computer Science student</em> at 
+            <a href="https://www.bracu.ac.bd/" target="_blank">BRAC University</a>.
+            I’m passionate about <strong>AI</strong>, <strong>web development</strong>, and building creative digital experiences.</p>
+        <blockquote>“The best way to predict the future is to invent it.” — Alan Kay</blockquote>
+    </section>
+
+    <section id="education">
+        <h2>Education</h2>
+        <table>
+            <tr>
+                <th>Institution</th>
+                <th>Degree</th>
+                <th>Year</th>
+                <th>Description</th>
+            </tr>
+            <tr>
+                <td>BRAC University</td>
+                <td>BSc in Computer Science</td>
+                <td>2021 - Present</td>
+                <td rowspan="3">
+                    Focused on <em>software engineering</em>, <em>AI</em>, <em>algorithms</em> and <em>data structures</em>.<br>
+                    Was a member of Brac University Programming Club (BUCC) 
+                </td>
+            </tr>
+            <tr>
+                <td>Milestone College</td>
+                <td>HSC</td>
+                <td>2020</td>
+            </tr>
+            <tr>
+                <td>Monipur High School</td>
+                <td>SSC</td>
+                <td>2018</td>
+            </tr>
+            <tr>
+                <td colspan="4"><strong>Achievements:</strong> Worked on MERN, Django, OpenGL, Kotlin and Flutter Project</td>
+            </tr>
+        </table>
+    </section>
+
+    <section id="skills">
+        <h2>Technical Skills</h2>
+        <ul>
+            <li><b>Languages:</b> HTML, CSS, JavaScript, Python, C, C++, Java</li>
+            <li><b>Frameworks:</b> React, Django</li>
+            <li><b>Databases:</b> MySQL, Firebase, MONGODB</li>
+            <li><b>Others:</b> Problem Solving, Web Development, Data Structures, Algorithms</li>
+        </ul>
+    </section>
+
+    <section id="favorites">
+        <h2>My Favorites</h2>
+        <p><i>“Movies inspire creativity and imagination.”</i></p>
+        <ol>
+            <li>Inception</li>
+            <li>Interstellar</li>
+            <li>Parasite</li>
+            <li>Whiplash</li>
+            <li>Avengers: Endgame</li>
+            <li>The Dark Knight</li>
+            <li>Shutter Island</li>
+            <li>Dune</li>
+            <li>Joker</li>
+            <li>Oppenheimer</li>
+        </ol>
+    </section>
+
+    <section id="links">
+        <h2>My Interests & Links</h2>
+        <div class="link-category">
+            <h3>🏸 Hobbies</h3>
+            <div class="hobby-container">
+                <div class="hobby">
+                    <strong>Traveling</strong><br>
+                    <img src="https://cdn-icons-png.flaticon.com/512/201/201623.png" alt="Travel">
+                </div>
+                <div class="hobby">
+                    <strong>Watching Movies</strong><br>
+                    <img src="https://cdn-icons-png.flaticon.com/512/727/727245.png" alt="Movies">
+                </div>
+            </div>
+        </div>
+
+        <div class="link-category">
+            <h3>⚽ Sports</h3>
+            <ul class="sports">
+                <li><a href="https://www.icc-cricket.com/" target="_blank">Cricket</a></li>
+                <li><a href="https://www.fifa.com/" target="_blank">Football</a></li>
+                <li><a href="https://bwfbadminton.com/" target="_blank">Badminton</a></li>
+            </ul>
+        </div>
+
+        <div class="link-category">
+            <h3>🎓 Extracurricular</h3>
+            <ul>
+                <li><a href="https://codeforces.com/profile/" target="_blank">Codeforces</a></li>
+                <li><a href="https://leetcode.com/u/masrol123/" target="_blank">LeetCode</a></li>
+            </ul>
+        </div>
+
+        <div class="link-category">
+            <h3>💬 CSE 391 Discord</h3>
+            <ul>
+                <li><a href="https://discord.gg/Tm3jG9qN" target="_blank">Join Discord Server</a></li>
+            </ul>
+        </div>
+
+        <p style="color: #333;"><b>Quote:</b> <i>“Stay curious, stay humble, and keep learning.”</i></p>
+    </section>
+
+    <section id="contact">
+        <h2>Contact Me</h2>
+        <form action="https://formspree.io/f/xzzjnbpy" method="POST">
+            <label>Name:</label>
+            <input type="text" name="name" required><br>
+            <label>Email:</label>
+            <input type="email" name="email" required><br>
+            <label>Message:</label><br>
+            <textarea name="message" rows="4" cols="40" required></textarea><br>
+            <button type="submit">Send</button>
+        </form>
+
+        <div class="social-icons">
+            <a href="https://github.com/" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/25/25231.png" alt="GitHub"></a>
+            <a href="http://linkedin.com/in/montasirmasrol" target="_blank"><img src="https://cdn-icons-png.flaticon.com/512/174/174857.png" alt="LinkedIn"></a>
+            <a href="mailto:montasir.masrol@gmail.com"><img src="https://cdn-icons-png.flaticon.com/512/732/732200.png" alt="Gmail"></a>
+        </div>
+    </section>
+
+    <footer>
+        <p>📍 Location: Dhaka, Bangladesh</p>
+        <p id="lastModified"></p>
+        <p>&copy; 2025 Montasir Chowdhury Masrol. All Rights Reserved.</p>
+    </footer>
+
+    <script>
+        // Display last modified date
+        document.getElementById("lastModified").innerHTML = "Last modified: " + document.lastModified;
+
+        // Dark/Light mode toggle
+        const toggleButton = document.getElementById("mode-toggle");
+        toggleButton.addEventListener("click", () => {
+            document.body.classList.toggle("dark-mode");
+            toggleButton.textContent = document.body.classList.contains("dark-mode") ? "☀️ Light Mode" : "🌙 Dark Mode";
+        });
+    </script>
+</body>
+</html>
